@@ -10,21 +10,34 @@ const CONFIG = {
 // EmailJS template variables expected: to_email, answer, page_message, submitted_at.
 // Configure EmailJS at https://www.emailjs.com/ and restrict the public key to your GitHub Pages domain.
 
+
 const compliments = [
-  "You make ordinary moments feel a little more magical.",
-  "Your smile deserves its own little sunbeam.",
-  "You are someone's favourite notification. Probably more than one person's.",
-  "The world got a little luckier when you arrived.",
-  "You have a lovely way of making people feel seen.",
-  "Never underestimate how much brightness you bring."
+  "You're proof that magic doesn't always need a wand.",
+  "You make even the most ordinary days feel like a favourite memory.",
+  "You're a lovely plot twist in this otherwise ordinary story.",
+  "Somewhere between Hogwarts and reality, you became my favourite kind of magic.",
+  "You have a way of becoming someone's favourite part of the day.",
+  "If life were a sitcom, your scenes would always be my favourites.",
+  "Some people are sunshine. You're the whole golden hour.",
+  "You make being around you feel like the easiest thing in the world.",
+  "You're my kind of person. The kind I'd save a seat for at Central Perk.",
+  "Your smile is honestly one of my favourite things.",
+  "Not all magic happens at Hogwarts. Some of it just smiles at you.",
+  "I hope life gives you as many reasons to smile as you unknowingly give others.",
+  "I'd happily sit through 10 seasons of life's nonsense with your company.",
+  "You have a little magic in the way you exist.",
+  "If I had a Patronus, it would probably be the feeling of seeing you smile.",
+  "You make even the boring episodes worth sticking around for.",
+  "You make the world feel a little softer."
 ];
+
 const noMessages = [
-  "Pakka? 🥺 Ek baar aur soch lo…",
-  "Are you sure sure? Like, 100% sure?",
-  "Itna jaldi no? My tiny heart needs a recount. 😭",
-  "Last chance to change your mind, cutie?",
-  "Okay, no pressure. But… pakka? ♡",
-  "I respect that. Just checking once more!"
+  "Pakka bhai? 🥺",
+  "Are you sure sure like 100% sure?",
+  "Hellna bruh this shit cannot be real 😭",
+  "Dekh lo bhai matlab jaisa bhi thik lage",
+  "Okay, no pressure. But still bhai pakka? ♡",
+  "Allowed nahi hai crID Eqhub remember Jaihanuman3$"
 ];
 let noCount = 0;
 const $ = id => document.getElementById(id);
@@ -102,7 +115,7 @@ $("secretBtn").addEventListener("click", () => {
   }
 
   secretMessage.textContent =
-    "Here's your secret: you deserve all the good things coming your way. ♡";
+    "Maybe in someones eyes you are their light and in someones, maybe just a source of illumination? In mine toh, as always Deviji ♡";
 
   voiceSection.hidden = false;
 
@@ -126,7 +139,7 @@ $("celebrateBtn").addEventListener("click",()=>{
 // and clearly tells the visitor that delivery is not active yet.
 async function sendResponse(answer){
   const message = answer==="Yes"
-    ? "YAYYYY! Thank you so much, cutie! Abhinav has just received your confirmation email. Time to prepare… can't let the queen bow down, hehe. 👑"
+    ? "Babu acceptance nahi aa rahi but still cutie mene email set kar diya hai so ek email template set kar diya hai jk so lets discuss the timings once you're back? prepare karna padega can't let the queen bow down who's the prettiest the baddest the cutest senorita maria te quiero te quiero, hehe. 👑"
     : noMessages[noCount % noMessages.length];
   $("responseMessage").textContent=message;
   if(answer==="Yes") confetti(130);
