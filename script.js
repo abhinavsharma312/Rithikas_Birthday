@@ -140,7 +140,7 @@ $("celebrateBtn").addEventListener("click",()=>{
 // and clearly tells the visitor that delivery is not active yet.
 async function sendResponse(answer){
   const message = answer==="Yes"
-    ? "Babu acceptance nahi aa rahi but still cutie mene email set kar diya hai so ek email template set kar diya hai jk so lets discuss the timings once you're back? prepare karna padega can't let the queen bow down who's the prettiest the baddest the cutest senorita maria te quiero te quiero, hehe. 👑"
+    ? "Babu acceptance nahi aa rahi but still cutie i set up an email template so that when you click on Yes i get a notification, also lets discuss the timings then once you're back? prepare karna padega can't let the queen bow down who's the prettiest the baddest the cutest senorita maria te quiero te quiero, hehe. 👑"
     : noMessages[noCount % noMessages.length];
   $("responseMessage").textContent=message;
   if(answer==="Yes") confetti(130);
