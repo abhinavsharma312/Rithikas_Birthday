@@ -68,14 +68,12 @@ $("secretBtn").addEventListener("click", () => {
   $("secretMessage").textContent =
     "Here's your secret: you deserve all the good things coming your way. ♡";
 
-  // Reveal the voice-note section
   const voiceSection = $("voice-note");
+
   voiceSection.hidden = false;
 
-  // Trigger confetti
   confetti(22);
 
-  // Smoothly scroll to the voice note
   setTimeout(() => {
     voiceSection.scrollIntoView({
       behavior: "smooth",
