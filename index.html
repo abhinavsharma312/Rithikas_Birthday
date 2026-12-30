@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <title>A Little Something for You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <nav class="nav"><a class="brand" href="#home">a little something <span>♡</span></a><button id="musicToggle" class="music-btn" aria-label="Toggle background music">♫ <span>Music off</span></button></nav>
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">MADE WITH A LITTLE EXTRA LOVE</p>
+      <h1>Hey, <em>birthday girl.</em></h1>
+      <p class="hero-copy">A tiny corner of the internet, made just to make you smile.</p>
+      <a class="primary-btn" href="#memories">Open your little surprise <span>↓</span></a>
+      <div class="hero-decoration">✦</div>
+      <p class="scroll-note">take your time · there's more below</p>
+    </section>
+
+    <section class="section" id="memories">
+      <div class="section-heading"><p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p><h2>A few memories <em>to keep.</em></h2><p>Tap any picture to see it a little closer.</p></div>
+      <div class="gallery" id="gallery">
+        <button class="photo-card tilt-left" data-caption="A moment worth keeping forever."><img src="assets/photo-1.jpg" alt="Memory one"><span>the little things ♡</span></button>
+        <button class="photo-card tilt-right" data-caption="Some days become favourite memories without even trying."><img src="assets/photo-2.jpg" alt="Memory two"><span>one for the scrapbook</span></button>
+        <button class="photo-card tilt-left" data-caption="Here's to more moments just like this."><img src="assets/photo-3.jpg" alt="Memory three"><span>more of this, please</span></button>
+      </div>
+      <p class="hint">Replace the sample photos in the <code>assets</code> folder with your own.</p>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="section-heading"><p class="eyebrow">THE STORY SO FAR</p><h2>Little chapters, <em>lovely you.</em></h2></div>
+      <div class="timeline">
+        <article><span class="timeline-dot">♡</span><p class="eyebrow">CHAPTER 01</p><h3>The first hello</h3><p>Some beginnings are quiet, but they stay with you.</p></article>
+        <article><span class="timeline-dot">✦</span><p class="eyebrow">CHAPTER 02</p><h3>The unexpected smiles</h3><p>Those random conversations that somehow made the day better.</p></article>
+        <article><span class="timeline-dot">☾</span><p class="eyebrow">CHAPTER 03</p><h3>More memories ahead</h3><p>The best pages are still waiting to be written.</p></article>
+      </div>
+      <p class="hint">Edit these chapters and dates in <code>index.html</code> to match your real memories.</p>
+    </section>
+
+    <section class="section bouquet-section">
+      <div class="bouquet">💐</div><p class="eyebrow">DELIVERED WITH A SMILE</p><h2>A bouquet that <em>never wilts.</em></h2>
+      <p>For someone who deserves flowers on ordinary days, too.</p>
+      <button class="outline-btn" id="bouquetBtn">Make the flowers bloom</button>
+      <p id="bouquetMessage" class="small-message" aria-live="polite"></p>
+    </section>
+
+    <section class="section compliment-section">
+      <p class="eyebrow">A VERY IMPORTANT REMINDER</p><h2>In case you <em>forgot…</em></h2>
+      <div class="compliment-card"><span>✧</span><p id="compliment">You make ordinary moments feel a little more magical.</p><span>✧</span></div>
+      <button class="outline-btn" id="complimentBtn">Tell me another</button>
+    </section>
+
+    <section class="section letter-section">
+      <div class="letter-paper"><p class="eyebrow">A NOTE, JUST FOR YOU</p><h2>Dear <em>you,</em></h2>
+        <p>Happy birthday, cutie. I hope this year is gentle with you, brings you unexpected happiness, and gives you a hundred reasons to smile.</p>
+        <p>Keep being your wonderfully unique self. The world is a little brighter with you in it, and I hope today reminds you how loved and appreciated you are.</p>
+        <p class="signature">With a whole lot of warmth, <br><em>Abhinav ♡</em></p>
+      </div>
+    </section>
+
+    <section class="section voice-section">
+      <p class="eyebrow">A LITTLE SOMETHING IN MY VOICE</p><h2>Press play, <em>when you're ready.</em></h2>
+      <div class="audio-card"><span class="audio-icon">♫</span><div><strong>A tiny voice note</strong><p>Add your own recording as <code>assets/voice-note.mp3</code>.</p></div><audio controls preload="none"><source src="assets/voice-note.mp3" type="audio/mpeg">Your browser does not support audio.</audio></div>
+    </section>
+
+    <section class="section cake-section">
+      <p class="eyebrow">MAKE A WISH</p><h2>One more candle, <em>one more dream.</em></h2>
+      <div class="cake" id="cake"><div class="flame"></div><div class="candle"></div><div class="icing"></div><div class="cake-layer"></div><div class="cake-plate"></div></div>
+      <p>Tap the cake to make a wish and celebrate.</p>
+      <button class="primary-btn" id="celebrateBtn">Make a wish ✨</button>
+      <p id="wishMessage" class="small-message" aria-live="polite"></p>
+    </section>
+
+    <section class="section hidden-section">
+      <p class="eyebrow">PSSST… A SECRET</p><h2>There's a little <em>secret here.</em></h2>
+      <button class="secret-heart" id="secretBtn" aria-label="Reveal a secret">♡</button>
+      <p id="secretMessage" class="small-message" aria-live="polite">Some surprises are hiding in plain sight.</p>
+    </section>
+
+    <section class="section response-section" id="reply">
+      <p class="eyebrow">AND NOW, ONE LAST QUESTION</p><h2>Will you make <em>one more memory?</em></h2>
+      <p class="response-copy">No pressure, no wrong answer. Just a little question from me to you.</p>
+      <div class="answer-buttons"><button class="yes-btn" id="yesBtn">Yes, let's do it ♡</button><button class="no-btn" id="noBtn">No, not this time</button></div>
+      <p id="responseMessage" class="response-message" aria-live="polite"></p>
+      <p class="tiny-note">Your answer will be sent privately when the email feature is configured.</p>
+    </section>
+  </main>
+  <footer>made with ♡ and a little bit of courage · <span>Abhinav</span></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview"><button id="closeLightbox" aria-label="Close">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div>
+  <audio id="bgMusic" loop preload="none"><source src="assets/background-music.mp3" type="audio/mpeg"></audio>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
