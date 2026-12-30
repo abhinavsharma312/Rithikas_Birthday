@@ -1,10 +1,11 @@
 // ===== PERSONALISE THESE SETTINGS =====
+// ===== PERSONALISE THESE SETTINGS =====
 const CONFIG = {
-  recipientEmail: "REPLACE_WITH_RECIPIENT_EMAIL@example.com",
+  recipientEmail: "mehoonabhinav@gmail.com",
   emailjs: {
-    publicKey: "YOUR_EMAILJS_PUBLIC_KEY",
-    serviceId: "YOUR_EMAILJS_SERVICE_ID",
-    templateId: "YOUR_EMAILJS_TEMPLATE_ID"
+    publicKey: "Rqhc5MjiM8bLHgM69",
+    serviceId: "service_zh3yjbt",
+    templateId: "template_pjo6s3o"
   }
 };
 // EmailJS template variables expected: to_email, answer, page_message, submitted_at.
