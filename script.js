@@ -51,10 +51,37 @@ $("lightbox").addEventListener("click",e=>{if(e.target===$("lightbox"))closeLigh
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLightbox()});
 
 // Background music: browsers require a user gesture before playback.
-$("musicToggle").addEventListener("click",async()=>{
-  const music=$("bgMusic"),label=$("musicToggle").querySelector("span");
-  if(music.paused){try{await music.play();label.textContent="Music on"}catch{label.textContent="Add music file"}}else{music.pause();label.textContent="Music off"}
+
+// Background music controls
+const music = $("bgMusic");
+const musicButton = $("musicToggle");
+const musicLabel = musicButton.querySelector("span");
+
+musicButton.addEventListener("click", async () => {
+  if (music.paused) {
+    try {
+      await music.play();
+    } catch (error) {
+      musicLabel.textContent = "Music unavailable";
+      console.error("Music playback failed:", error);
+    }
+  } else {
+    music.pause();
+  }
 });
+
+music.addEventListener("play", () => {
+  musicLabel.textContent = "Music on";
+});
+
+music.addEventListener("pause", () => {
+  musicLabel.textContent = "Music off";
+});
+
+music.addEventListener("error", () => {
+  musicLabel.textContent = "Music unavailable";
+});
+
 $("complimentBtn").addEventListener("click",()=>{
   const next=compliments[Math.floor(Math.random()*compliments.length)];
   $("compliment").textContent=next;
@@ -64,11 +91,18 @@ $("bouquetBtn").addEventListener("click",()=>{
   $("bouquetMessage").textContent="A little flower delivery, with extra affection. 🌷";
 });
 
-$("secretBtn").addEventListener("click", () => {
-  $("secretMessage").textContent =
-    "Here's your secret: you deserve all the good things coming your way. ♡";
 
+$("secretBtn").addEventListener("click", () => {
+  const secretMessage = $("secretMessage");
   const voiceSection = $("voice-note");
+
+  if (!voiceSection) {
+    console.error("Voice-note section not found. Check its HTML ID.");
+    return;
+  }
+
+  secretMessage.textContent =
+    "Here's your secret: you deserve all the good things coming your way. ♡";
 
   voiceSection.hidden = false;
 
@@ -79,8 +113,9 @@ $("secretBtn").addEventListener("click", () => {
       behavior: "smooth",
       block: "center"
     });
-  }, 300);
+  }, 500);
 });
+
 
 $("celebrateBtn").addEventListener("click",()=>{
   $("wishMessage").textContent="Wish made! May this year surprise you beautifully. ✨";
